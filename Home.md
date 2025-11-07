@@ -17,6 +17,6 @@ Este sistema no solo busca digitalizar un proceso tradicional, sino también **t
 
 ---
 
->  **Autor:** Equipo de Desarrollo de Ingeniería de Software  
+>  **Autor:** Sara Valentina Delgado Muñoz  
 >  **Versión:** 1.0  
 >  **Última actualización:** Octubre 2025
