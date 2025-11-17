@@ -59,4 +59,4 @@ El proyecto cuenta con la especificación completa de requisitos, diseño de bas
 - Configuración de seguridad Django estándar
 - Soporte para múltiples parqueaderos
 
-Desarrollado como proyecto final de grado universitario.
+Desarrollado como proyecto final by Sara Delgado.
