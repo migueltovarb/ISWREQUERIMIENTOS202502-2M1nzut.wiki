@@ -1,4 +1,4 @@
-# ParkingFlow - Sistema de Gestión de Parqueaderos
+# Sistema de Gestión de Parqueaderos
 
 ## Descripción
 Sistema web desarrollado en Python/Django para la gestión automatizada de parqueaderos. Permite reservas en línea y administración centralizada de múltiples ubicaciones.
