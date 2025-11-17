@@ -55,7 +55,6 @@ El proyecto cuenta con la especificación completa de requisitos, diseño de bas
 - Arquitectura MVC con Django
 - Base de datos relacional SQLite
 - Interfaz responsive HTML/CSS
-- Sin dependencias de JavaScript
 - Configuración de seguridad Django estándar
 - Soporte para múltiples parqueaderos
 
