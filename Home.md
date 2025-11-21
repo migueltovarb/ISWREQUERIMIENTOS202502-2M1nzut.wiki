@@ -60,6 +60,56 @@
 
 [Interfaz de Usuario](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#interfaz-de-usuario)
 
+[5. REQUERIMIENTOS NO FUNCIONALES](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#5-requerimientos-no-funcionales)
+
+[5.1 Objetivos de Negocio](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#51-objetivos-de-negocio)
+
+[5.2 Restricciones de Negocio](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#52-restricciones-de-negocio)
+
+[5.3 Restricciones de Tecnología](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#53-restricciones-de-tecnolog%C3%ADa)
+
+[Tabla 5.3.1 - Tecnologías Permitidas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-531---tecnolog%C3%ADas-permitidas)
+
+[Tabla 5.3.2 - Tecnologías Prohibidas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-532---tecnolog%C3%ADas-prohibidas)
+
+[Tabla 5.3.3 - Configuraciones Técnicas Obligatorias](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-533---configuraciones-t%C3%A9cnicas-obligatorias)
+
+[5.4 Requisitos Significativos de Arquitectura](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#54-requisitos-significativos-de-arquitectura)
+
+[5.4.1 Patrón Arquitectónico](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#541-patr%C3%B3n-arquitect%C3%B3nico)
+
+[5.4.2 Componentes Críticos](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#542-componentes-cr%C3%ADticos)
+
+[5.5 ESCENARIOS DE CALIDAD](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#55-escenarios-de-calidad)
+
+[Tabla 5.5.1 - Usabilidad del Sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-551---usabilidad-del-sistema)
+
+[Tabla 5.5.2 - Diseño Responsive](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-552---dise%C3%B1o-responsive)
+
+[Tabla 5.5.3 - Curva de Aprendizaje](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-553---curva-de-aprendizaje)
+
+[Tabla 5.5.4 - Seguridad de Pagos](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-554---seguridad-de-pagos)
+
+[Tabla 5.5.5 - Autenticación](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-555---autenticaci%C3%B3n)
+
+[Tabla 5.5.6 - Validación QR](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-556---validaci%C3%B3n-qr)
+
+[Tabla 5.5.7 - Stack Tecnológico](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-557---stack-tecnol%C3%B3gico)
+
+[Tabla 5.5.8 - Frontend](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-558---frontend)
+
+[Tabla 5.5.9 - Gestión de Reservas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-559---gesti%C3%B3n-de-reservas)
+
+[Tabla 5.5.10 - Renderizado](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-5510---renderizado)
+
+[Tabla 5.5.11 - Seguridad](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-5511---seguridad)
+
+[Tabla 5.5.12 - Disponibilidad](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-5512---disponibilidad)
+
+[Tabla 5.5.13 - Respaldo Datos](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-5513---respaldo-datos)
+
+[Tabla 5.5.14 - Mantenibilidad](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#tabla-5514---mantenibilidad)
+
 ---
 
 ## Descripción General
