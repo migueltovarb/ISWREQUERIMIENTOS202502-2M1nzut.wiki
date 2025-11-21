@@ -18,11 +18,21 @@
 
 [1.5 Referencias](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#15-referencias)
 
-### Desarrollo
-5. [Arquitectura del Sistema](Arquitectura.md)
-6. [API y Endpoints](API.md)
-7. [Base de Datos](Base-Datos.md)
-8. [Configuración](Configuracion.md)
+[2. Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#2-descripci%C3%B3n-general)
+
+[2.1 Perspectiva del Producto](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#21-perspectiva-del-producto)
+
+[2.2 Funciones del Producto](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#22-funciones-del-producto)
+
+[2.3 Clases de Usuario y Características](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#23-clases-de-usuario-y-caracter%C3%ADsticas)
+
+[2.4 Ambiente de Operación](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#24-ambiente-de-operaci%C3%B3n)
+
+[2.5 Restricciones de Diseño e Implementación](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#25-restricciones-de-dise%C3%B1o-e-implementaci%C3%B3n)
+
+[2.6 Documentación del Usuario](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#26-documentaci%C3%B3n-del-usuario)
+
+[2.7 Suposiciones y Dependencias](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#27-suposiciones-y-dependencias)
 
 ### Roles de Usuario
 9. [Para Clientes](Clientes.md)
