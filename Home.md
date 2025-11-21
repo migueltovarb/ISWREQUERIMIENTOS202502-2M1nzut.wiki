@@ -9,11 +9,17 @@
 [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n)
 
 [Sistema de Gestión de Reservas de Parqueadero](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#sistema-de-gesti%C3%B3n-de-reservas-de-parqueadero)
+
 [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#1-introducci%C3%B3n)
+
 [1.1 Propósito](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#11-prop%C3%B3sito)
+
 [1.2 Convenciones del Documento](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#12-convenciones-del-documento)
+
 [1.3 Audiencia Intencionada y Sugerencias de Lectura](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#13-audiencia-intencionada-y-sugerencias-de-lectura)
+
 [1.4 Alcance del Producto](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#14-alcance-del-producto)
+
 [1.5 Referencias](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#15-referencias)
 
 ### Desarrollo
