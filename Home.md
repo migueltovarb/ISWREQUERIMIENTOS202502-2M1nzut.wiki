@@ -1,61 +1,102 @@
-# Sistema de Gestión de Parqueaderos
+# Sistema de Gestión de Reservas de Parqueadero - Wiki
 
-## Descripción
-Sistema web desarrollado en Python/Django para la gestión automatizada de parqueaderos. Permite reservas en línea y administración centralizada de múltiples ubicaciones.
+**Solución web integral para la gestión automatizada de reservas de parqueaderos**
 
-## Tecnologías
-- Backend: Python + Django
-- Base de datos: SQLite
-- Frontend: HTML5 + CSS3
-- Seguridad: Autenticación Django integrada
+---
 
-## Funcionalidades Principales
+## Índice de Contenidos
 
-### Para Clientes
-- Registro y autenticación de usuarios
-- Reserva de espacios en línea
-- Gestión de vehículos personales
-- Historial de reservas y pagos
-- Sistema de pagos integrado con PSE
+### Documentación del Proyecto
+1. [Especificación de Requisitos (SRS)](SRS.md)
+2. [Plan de Proyecto](Plan-Proyecto.md)
+3. [Manual de Instalación](Instalacion.md)
+4. [Guía de Usuario](Guia-Usuario.md)
 
-### Para Empleados
-- Validación de códigos QR en entrada/salida
-- Control manual de acceso vehicular
-- Consulta de reservas activas
-- Sistema de respaldo para fallos
+### Desarrollo
+5. [Arquitectura del Sistema](Arquitectura.md)
+6. [API y Endpoints](API.md)
+7. [Base de Datos](Base-Datos.md)
+8. [Configuración](Configuracion.md)
 
-### Para Administradores
-- Dashboard con métricas en tiempo real
-- Gestión de tarifas y precios
-- Reportes de ocupación e ingresos
-- Control de usuarios y roles
-- Gestión multi-parqueadero
+### Roles de Usuario
+9. [Para Clientes](Clientes.md)
+10. [Para Empleados](Empleados.md)
+11. [Para Administradores](Administradores.md)
 
-## Módulos Implementados
+---
 
-### Gestión de Reservas
-Sistema completo de reservas con validación de disponibilidad en tiempo real, modificación y cancelación.
+## Descripción General
 
-### Sistema de Pagos
-Integración con pasarela PSE para procesamiento seguro de transacciones y generación de comprobantes.
+El **Sistema de Gestión de Reservas de Parqueadero** es una solución web desarrollada en Python/Django que permite:
 
-### Control de Acceso
-Generación de códigos QR únicos por reserva y validación por parte del personal operativo.
+- Reservas online en tiempo real
+- Control de acceso mediante códigos QR
+- Procesamiento de pagos integrado con PSE
+- Gestión administrativa completa
+- Interfaz responsive para todos los dispositivos
 
-### Comunicaciones
-Sistema de notificaciones automáticas por email para confirmaciones, recordatorios y comprobantes.
+---
 
-### Seguridad
-Autenticación robusta con roles diferenciados, protección CSRF y validación de datos en todos los formularios.
+## Stack Tecnológico
 
-## Estado Actual
-El proyecto cuenta con la especificación completa de requisitos, diseño de base de datos, historias de usuario detalladas y prototipos de interfaz. Actualmente en fase de implementación de los modelos Django y vistas.
+| Capa | Tecnología |
+|------|------------|
+| Backend | Python 3.8+, Django 4.0+ |
+| Base de Datos | SQLite (Desarrollo), PostgreSQL (Producción) |
+| Frontend | HTML5, CSS3, Django Templates |
+| Seguridad | Django Security Framework |
+| Pagos | Integración PSE |
+| Hosting | Servidor compatible con WSGI |
 
-## Características Técnicas
-- Arquitectura MVC con Django
-- Base de datos relacional SQLite
-- Interfaz responsive HTML/CSS
-- Configuración de seguridad Django estándar
-- Soporte para múltiples parqueaderos
+---
 
-Desarrollado como proyecto final by Sara Delgado.
+## Roles del Sistema
+
+### Clientes
+- Registro y autenticación
+- Reserva de espacios
+- Gestión de vehículos
+- Historial de reservas
+
+### Empleados
+- Validación de códigos QR
+- Control de ingreso/salida
+- Atención presencial
+
+### Administradores
+- Configuración del sistema
+- Gestión de tarifas
+- Reportes y estadísticas
+- Control de usuarios
+
+---
+
+## Estado del Proyecto
+
+| Componente | Estado | Versión |
+|------------|--------|---------|
+| Especificación | Completado | v1.0 |
+| Desarrollo | En progreso | v0.8 |
+| Pruebas | Pendiente | - |
+| Documentación | En desarrollo | v0.9 |
+
+---
+
+## Soporte y Contacto
+
+- Email del equipo: sara.delgado@campusucc.edu.co
+- Tutor del proyecto: Sara Valentina Delgado Muñoz
+- Fecha de entrega: 21 de noviembre 2025
+
+---
+
+## Métricas del Proyecto
+
+- 85% - Especificación completada
+- 60% - Desarrollo implementado  
+- 0% - Pruebas realizadas
+- 75% - Documentación escrita
+
+---
+
+**Proyecto de Trabajo Final**
