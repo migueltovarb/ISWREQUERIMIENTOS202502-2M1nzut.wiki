@@ -8,8 +8,6 @@
 
 [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n)
 
-[1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#1-introducci%C3%B3n)
-
 [1.1 Propósito](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#11-prop%C3%B3sito)
 
 [1.2 Convenciones del Documento](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#12-convenciones-del-documento)
