@@ -59,7 +59,6 @@
 | Componente | Enlace |
 |------------|--------|
 | **5. Requerimientos no funcionales** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales) |
-| **5. REQUERIMIENTOS NO FUNCIONALES** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#5-requerimientos-no-funcionales) |
 | **5.1 Objetivos de Negocio** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#51-objetivos-de-negocio) |
 | **5.2 Restricciones de Negocio** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#52-restricciones-de-negocio) |
 | **5.3 Restricciones de Tecnología** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/5.-Requerimientos-no-funcionales#53-restricciones-de-tecnolog%C3%ADa) |
