@@ -42,6 +42,24 @@
 
 [3.4 Interfaces de Comunicación](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/3.-Requisitos-de-la-interfaz-externa#34-interfaces-de-comunicaci%C3%B3n)
 
+[4. Características del sistema](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema)
+
+[Índice de Historias de Usuario - Sistema de Gestión de Parqueaderos](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#%C3%ADndice-de-historias-de-usuario---sistema-de-gesti%C3%B3n-de-parqueaderos)
+
+[Módulo de Autenticación y Gestión de Usuarios](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#m%C3%B3dulo-de-autenticaci%C3%B3n-y-gesti%C3%B3n-de-usuarios)
+
+[Sistema de Reservas](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#sistema-de-reservas)
+
+[Gestión de Acceso](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#gesti%C3%B3n-de-acceso)
+
+[Sistema de Pagos](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#sistema-de-pagos)
+
+[Comunicaciones](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#comunicaciones)
+
+[Administración](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#administraci%C3%B3n)
+
+[Interfaz de Usuario](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#interfaz-de-usuario)
+
 ---
 
 ## Descripción General
