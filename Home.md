@@ -34,10 +34,13 @@
 
 [2.7 Suposiciones y Dependencias](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/2.-Descripci%C3%B3n-general#27-suposiciones-y-dependencias)
 
-### Roles de Usuario
-9. [Para Clientes](Clientes.md)
-10. [Para Empleados](Empleados.md)
-11. [Para Administradores](Administradores.md)
+[3.1 Interfaces de Usuario](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/3.-Requisitos-de-la-interfaz-externa#31-interfaces-de-usuario)
+
+[3.2 Interfaces de Hardware](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/3.-Requisitos-de-la-interfaz-externa#32-interfaces-de-hardware)
+
+[3.3 Interfaces de Software](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/3.-Requisitos-de-la-interfaz-externa#33-interfaces-de-software)
+
+[3.4 Interfaces de Comunicación](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/3.-Requisitos-de-la-interfaz-externa#34-interfaces-de-comunicaci%C3%B3n)
 
 ---
 
