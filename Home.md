@@ -8,8 +8,6 @@
 
 [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n)
 
-[Sistema de Gestión de Reservas de Parqueadero](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#sistema-de-gesti%C3%B3n-de-reservas-de-parqueadero)
-
 [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#1-introducci%C3%B3n)
 
 [1.1 Propósito](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#11-prop%C3%B3sito)
