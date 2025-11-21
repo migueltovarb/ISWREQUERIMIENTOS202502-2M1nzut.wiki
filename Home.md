@@ -42,46 +42,17 @@
 
 ### MÓDULO 4: REQUISITOS FUNCIONALES
 
-| Sección | Enlace |
-|---------|--------|
-| **4. Características del sistema** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema) |
-| **Índice de Historias de Usuario** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#%C3%ADndice-de-historias-de-usuario---sistema-de-gesti%C3%B3n-de-parqueaderos) |
-
-#### 4.1 Autenticación y Gestión de Usuarios
-| Componente | Enlace |
-|------------|--------|
-| Módulo de Autenticación y Gestión de Usuarios | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#m%C3%B3dulo-de-autenticaci%C3%B3n-y-gesti%C3%B3n-de-usuarios) |
-
-#### 4.2 Gestión de Reservas
-| Componente | Enlace |
-|------------|--------|
-| Sistema de Reservas | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#sistema-de-reservas) |
-
-#### 4.3 Control de Acceso
-| Componente | Enlace |
-|------------|--------|
-| Gestión de Acceso | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#gesti%C3%B3n-de-acceso) |
-
-#### 4.4 Sistema de Pagos
-| Componente | Enlace |
-|------------|--------|
-| Sistema de Pagos | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#sistema-de-pagos) |
-
-#### 4.5 Comunicaciones
-| Componente | Enlace |
-|------------|--------|
-| Comunicaciones | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#comunicaciones) |
-
-#### 4.6 Administración del Sistema
-| Componente | Enlace |
-|------------|--------|
-| Administración | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#administraci%C3%B3n) |
-
-#### 4.7 Interfaz de Usuario
-| Componente | Enlace |
-|------------|--------|
-| Interfaz de Usuario | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#interfaz-de-usuario) |
-
+| Módulo | Componente | Enlace |
+|--------|------------|--------|
+| **4. Características del sistema** | **Principal** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema) |
+| **Índice de Historias de Usuario** | **General** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#%C3%ADndice-de-historias-de-usuario---sistema-de-gesti%C3%B3n-de-parqueaderos) |
+| **4.1 Autenticación y Usuarios** | Módulo de Autenticación y Gestión de Usuarios | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#m%C3%B3dulo-de-autenticaci%C3%B3n-y-gesti%C3%B3n-de-usuarios) |
+| **4.2 Gestión de Reservas** | Sistema de Reservas | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#sistema-de-reservas) |
+| **4.3 Control de Acceso** | Gestión de Acceso | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#gesti%C3%B3n-de-acceso) |
+| **4.4 Sistema de Pagos** | Sistema de Pagos | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#sistema-de-pagos) |
+| **4.5 Comunicaciones** | Comunicaciones | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#comunicaciones) |
+| **4.6 Administración** | Administración | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#administraci%C3%B3n) |
+| **4.7 Interfaz de Usuario** | Interfaz de Usuario | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#interfaz-de-usuario) |
 ### MÓDULO 5: REQUISITOS NO FUNCIONALES
 
 | Sección | Enlace |
