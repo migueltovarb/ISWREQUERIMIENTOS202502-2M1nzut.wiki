@@ -17,7 +17,7 @@
 | 1.4 Alcance del Producto | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#14-alcance-del-producto) |
 | 1.5 Referencias | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/1.-Introducci%C3%B3n#15-referencias) |
 
-###MÓDULO 2: DESCRIPCIÓN GENERAL DEL SISTEMA
+### MÓDULO 2: DESCRIPCIÓN GENERAL DEL SISTEMA
 
 | Sección | Enlace |
 |---------|--------|
@@ -54,7 +54,7 @@
 | **Administración** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#administraci%C3%B3n) |
 | **Interfaz de Usuario** | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/4.-Caracter%C3%ADsticas-del-sistema#interfaz-de-usuario) |
 
-|###MÓDULO 5: REQUISITOS NO FUNCIONALES
+### MÓDULO 5: REQUISITOS NO FUNCIONALES
 
 | Componente | Enlace |
 |------------|--------|
