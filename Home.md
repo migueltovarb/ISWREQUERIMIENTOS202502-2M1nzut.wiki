@@ -40,7 +40,7 @@
 | 3.3 Interfaces de Software | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/3.-Requisitos-de-la-interfaz-externa#33-interfaces-de-software) |
 | 3.4 Interfaces de Comunicación | [Ver](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2M1nzut/wiki/3.-Requisitos-de-la-interfaz-externa#34-interfaces-de-comunicaci%C3%B3n) |
 
-##MÓDULO 4: REQUISITOS FUNCIONALES
+### MÓDULO 4: REQUISITOS FUNCIONALES
 
 | Componente | Enlace |
 |------------|--------|
